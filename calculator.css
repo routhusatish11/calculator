@@ -1,0 +1,105 @@
+/* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f3f4f6;
+}
+
+/* Calculator Container */
+.container {
+    width: 300px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* Display Input */
+#numbers {
+    width: 100%;
+    height: 60px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #f9fafb;
+    font-size: 1.5rem;
+    padding: 10px;
+    text-align: right;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Keys Container */
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* General Button Styling */
+button {
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Number Buttons */
+#keys button:not(.cal):not(.buttonclearall) {
+    background-color: #e5e7eb;
+    color: #333333;
+}
+
+#keys button:not(.cal):not(.buttonclearall):hover {
+    background-color: #d1d5db;
+}
+
+/* Operator Buttons */
+.cal {
+    background-color: #60a5fa;
+    color: #ffffff;
+}
+
+.cal:hover {
+    background-color: #3b82f6;
+}
+
+/* Equal Button */
+button[onclick="calculate('=')"] {
+    background-color: #10b981;
+    color: white;
+    grid-column: span 2; /* Span two columns for emphasis */
+}
+
+button[onclick="calculate('='):hover"] {
+    background-color: #059669;
+}
+
+/* Clear Button */
+.buttonclearall {
+    background-color: #ef4444;
+    color: white;
+    grid-column: span 2; /* Span two columns for emphasis */
+}
+
+.buttonclearall:hover {
+    background-color: #dc2626;
+}
+
+/* Special Buttons */
+button[onclick="display('.')"],
+button[onclick="display('%')"] {
+    background-color: #eab308;
+    color: #ffffff;
+}
+
+button[onclick="display('.')"]:hover,
+button[onclick="display('%')"]:hover {
+    background-color: #ca8a04;
+}
